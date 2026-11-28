@@ -1,0 +1,17 @@
+
+// 217. Contains Duplicate
+
+class DuplicateContains217 {
+    public boolean containsDuplicate(int[] nums) {
+        Set<Integer> unique = new HashSet<>();
+
+        for(int num : nums) {
+            if(unique.contains(num)) {
+                return true;
+            }
+            unique.add(num);
+        }
+
+        return false;
+    }
+}
