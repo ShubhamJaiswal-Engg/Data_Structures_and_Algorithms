@@ -1,0 +1,19 @@
+
+// 2104. Sum of Subarray Ranges
+
+class SumOfSubArrayRange2104 {
+    public long subArrayRanges(int[] nums) {
+        long answer = 0;
+
+        for(int i = 0; i < nums.length; i++) {
+            int min = nums[i];
+            int max = nums[i];
+            for(int j = i; j < nums.length; j++) {
+                min = Math.min(min, nums[j]);
+                max = Math.max(max, nums[j]);
+                answer += (long) max - min;
+            }
+        }
+        return answer;
+    }
+}
