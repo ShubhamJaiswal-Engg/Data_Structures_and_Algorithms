@@ -1,7 +1,7 @@
 
 // 862. Shortest Subarray with Sum at Least K
 
-class Solution {
+class ShortArrSumK862 {
     public int shortestSubarray(int[] nums, int k) {
         int n = nums.length;
         long[] prefix = new long[n + 1];
